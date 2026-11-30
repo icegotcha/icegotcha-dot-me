@@ -11,10 +11,9 @@ export enum WorkCategory {
 
 export enum WorkStatus {
   Planned = 'Planned',
-  InProgress = 'In progress',
-  Completed = 'Completed',
-  Released = 'Released · Complete',
-  ActiveDevelopment = 'Released · Ongoing',
+  InProgress = 'In Progress',
+  Ongoing = 'Ongoing',
+  Complete = 'Complete',
 }
 
 export interface ProjectImage {

@@ -42,7 +42,7 @@ export const WORKS: readonly Work[] = [
     ],
     excerpt:
       'A full-stack event booking and community management platform for workshops, private sessions, club activities, and memberships.',
-    status: WorkStatus.ActiveDevelopment,
+    status: WorkStatus.Ongoing,
     links: [
       {
         kind: 'link',
@@ -64,7 +64,7 @@ export const WORKS: readonly Work[] = [
     technologies: ['Astro', 'Svelte 5', 'TypeScript', 'Tailwind CSS 4', 'pnpm'],
     excerpt:
       'A personal blog for sharing knowledge, insights, and experiences in software development and related fields.',
-    status: WorkStatus.ActiveDevelopment,
+    status: WorkStatus.Ongoing,
     githubReadme: { repository: 'knowlats-dot-dev/website', ref: 'main' },
     links: [
       {
@@ -100,7 +100,7 @@ export const WORKS: readonly Work[] = [
     technologies: ['Go', 'Gin', 'MongoDB', 'Redis', 'RabbitMQ', 'Vue 3', 'Firebase Auth', 'Docker'],
     excerpt:
       'A demo project for a movie ticket booking system, showcasing the user interface and booking flow.',
-    status: WorkStatus.Released,
+    status: WorkStatus.Complete,
     gallery: [
       {
         src: '/images/works/cinema-ticket-booking-system-1.webp',
@@ -150,7 +150,7 @@ export const WORKS: readonly Work[] = [
     tags: ['Web Development', 'Frontend'],
     technologies: ['React', 'Next.js 16', 'CSS animations', 'Swiper.js', 'React Hook Form', 'Zod'],
     excerpt: 'A corporate website for Bitkub Blockchain, showcasing their services and projects.',
-    status: WorkStatus.Released,
+    status: WorkStatus.Complete,
     links: [
       {
         label: 'Visit website',
