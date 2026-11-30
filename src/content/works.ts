@@ -22,7 +22,7 @@ export const WORKS: readonly Work[] = [
   },
   {
     slug: 'soulcoach-by-cal',
-    year: '2025 - Present',
+    year: '2026 - Present',
     category: WorkCategory.Software,
     image: {
       src: '/images/portfolio/soulcoach-by-cal-cover.png',
