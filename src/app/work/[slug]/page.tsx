@@ -5,6 +5,7 @@ import WorkDetail from '@/components/organisms/WorkDetail'
 import { WORKS } from '@/content/works'
 import { fetchGitHubReadme } from '@/lib/githubReadme'
 import { SITE_NAME } from '@/lib/site'
+import { readWorkMarkdown } from '@/lib/workMarkdown'
 import type { Work } from '@/types'
 
 interface WorkPageProps {
@@ -39,10 +40,13 @@ export async function generateMetadata({ params }: WorkPageProps): Promise<Metad
 export default async function WorkPage({ params }: WorkPageProps): Promise<ReactElement> {
   const work = getWork((await params).slug)
   const index = WORKS.indexOf(work)
-  const readme = work.githubReadme ? await fetchGitHubReadme(work.githubReadme) : null
+  const [readme, markdown] = await Promise.all([
+    work.githubReadme ? fetchGitHubReadme(work.githubReadme) : null,
+    readWorkMarkdown(work.markdownFile),
+  ])
   return (
     <WorkDetail
-      work={readme ? { ...work, markdownContent: readme } : work}
+      work={{ ...work, markdownContent: readme || markdown || work.markdownContent }}
       markdownSource={readme ? work.githubReadme : undefined}
       previous={WORKS[index - 1]}
       next={WORKS[index + 1]}

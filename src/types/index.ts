@@ -52,6 +52,7 @@ export interface Work {
   status: WorkStatus
   tags: string[]
   technologies?: string[]
+  markdownFile?: string
   markdownContent?: string
   githubReadme?: GitHubReadmeSource
   preview?: WorkPreviewContent
